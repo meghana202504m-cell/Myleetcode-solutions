@@ -8,8 +8,8 @@
 Array, Two Pointers
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 0 ms
+- **Memory:** 43.2 MB
 
 ---
 
@@ -46,7 +46,7 @@ for (int i = 0; i < actualLength; i++) {
 
 If all assertions pass, then your solution will be  **accepted** .
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [3,2,2,3], val = 3
