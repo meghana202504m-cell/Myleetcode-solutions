@@ -1,6 +1,6 @@
 # 📝 28. Find the Index of the First Occurrence in a String (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/remove-element)
+🔗 [Problem Link](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -17,7 +17,7 @@ Two Pointers, String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algor
 
 Given two strings  `needle`  and  `haystack` , return the index of the first occurrence of  `needle`  in  `haystack` , or  `-1`  if  `needle`  is not part of  `haystack` .
 
-**Example 1:**
+OriginalJava **Example 1:**
 
 ```
 Input: haystack = "sadbutsad", needle = "sad"
